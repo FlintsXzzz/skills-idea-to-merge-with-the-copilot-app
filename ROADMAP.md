@@ -1,26 +1,26 @@
-# Mona's Bookmark Manager Roadmap
+# 🗺️ Mona's Bookmark Manager App — Roadmap
 
-A focused list of ideas to make saving and organizing bookmarks even better.
+A living plan for what's next: the features we want to build and the bugs and risks we're tracking.
 
 | Area | Item | Type | Priority |
 | --- | --- | --- | --- |
-| Discovery | Search & filter bookmarks | 🚀 | High |
-| Management | Edit a bookmark | 🚀 | Medium |
-| Organization | Tags or folders | 🚀 | Medium |
-| Portability | Import and export bookmarks | 🚀 | Medium |
-| Reliability | Duplicate slugs on re-add | 🐞 | Medium |
-| Validation | Empty-URL validation | 🐞 | Low |
-| Persistence | Losing bookmarks when localStorage is cleared | 🐞 | Medium |
+| Features | Search & filter bookmarks | 🚀 | High |
+| Features | Edit a saved bookmark | 🚀 | Medium |
+| Features | Tags or folders | 🚀 | Medium |
+| Features | Import / export bookmarks | 🚀 | Low |
+| Bugs & risks | Duplicate slugs on re-add | 🐞 | High |
+| Bugs & risks | Empty-URL validation | 🐞 | Medium |
+| Bugs & risks | Bookmarks lost when localStorage is cleared | 🐞 | Medium |
 
 ## 🚀 Planned features
 
 - 🔖 Search & filter bookmarks — priority: high
-- ✏️ Edit a bookmark — priority: medium
-- 🏷️ Tags or folders — priority: medium
-- 📦 Import and export bookmarks — priority: medium
+- ✏️ Edit a saved bookmark — priority: medium
+- 🗂️ Tags or folders — priority: medium
+- 🔁 Import / export bookmarks — priority: low
 
 ## 🐞 Known bugs & risks
 
-- 🐞 Duplicate slugs on re-add — priority: medium
-- ⚠️ Empty-URL validation — priority: low
-- 💾 Losing bookmarks when localStorage is cleared — priority: medium
+- 🧩 Duplicate slugs on re-add — priority: high
+- 🚫 Empty-URL validation — priority: medium
+- 💾 Bookmarks lost when localStorage is cleared — priority: medium
