@@ -107,6 +107,7 @@ const { title = "Mona's Bookmark Manager App" } = Astro.props;
         gap: 0.75rem;
         margin: 0.5rem 0;
       }
+      #list-header[hidden] { display: none; }
       .list-title { margin: 0; font-size: 1rem; font-family: var(--font-head); }
       .clear {
         background: transparent;
@@ -129,6 +130,7 @@ const { title = "Mona's Bookmark Manager App" } = Astro.props;
         border-radius: var(--radius);
       }
       .bookmark .url { flex: 1 1 12rem; overflow-wrap: anywhere; }
+      .bookmark .separator { white-space: pre; }
       .bookmark .slug {
         font-family: ui-monospace, "SF Mono", monospace;
         font-size: 0.85rem;
